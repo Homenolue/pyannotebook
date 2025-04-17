@@ -1,2 +1,2 @@
-# gtest-repo-student
+# BudgetWrap
 gtest repo
